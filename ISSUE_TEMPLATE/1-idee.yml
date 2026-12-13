@@ -1,0 +1,21 @@
+name: Idee oder Problem
+description: Kurz in deinen Worten. Claude macht daraus eine vollständige Aufgabe und fragt bei Lücken nach.
+labels: ["idee"]
+body:
+  - type: textarea
+    id: was
+    attributes:
+      label: Was willst du, oder was stimmt nicht?
+      description: Ein paar Sätze reichen. Ein Screenshot hilft, wenn es um eine Seite geht.
+    validations:
+      required: true
+  - type: textarea
+    id: fertig
+    attributes:
+      label: Woran merkst du, dass es erledigt ist?
+      description: Zum Beispiel „Die Seite lädt morgens in unter 3 Sekunden“.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Keine Passwörter, Tokens oder Zugangsdaten in ein Ticket schreiben.

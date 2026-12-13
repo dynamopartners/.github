@@ -1,0 +1,52 @@
+name: Aufgabe
+description: Vollständig beschrieben, damit sie gebaut werden kann. Erst mit dem Label „bereit“ wird daran gearbeitet.
+body:
+  - type: textarea
+    id: ziel
+    attributes:
+      label: Ziel
+      description: Was ist danach anders? Ein oder zwei Sätze.
+    validations:
+      required: true
+  - type: textarea
+    id: kontext
+    attributes:
+      label: Kontext
+      description: Warum, und was man nicht im Code findet. Keine Links auf Dinge, die nur Menschen öffnen können.
+    validations:
+      required: true
+  - type: textarea
+    id: umfang
+    attributes:
+      label: Umfang
+      description: Welche Dateien, Seiten oder Stellen betroffen sind.
+    validations:
+      required: true
+  - type: textarea
+    id: nicht-im-umfang
+    attributes:
+      label: Nicht im Umfang
+      description: Was ausdrücklich nicht dazugehört, auch wenn es naheliegt.
+    validations:
+      required: true
+  - type: textarea
+    id: akzeptanzkriterien
+    attributes:
+      label: Akzeptanzkriterien
+      description: Prüfbar formuliert. „Lädt in unter 2 Sekunden“ statt „soll schnell sein“.
+    validations:
+      required: true
+  - type: textarea
+    id: pruefung
+    attributes:
+      label: Prüfung
+      description: Mit welchem Test, Befehl oder Blick man nachweist, dass es erfüllt ist.
+    validations:
+      required: true
+  - type: textarea
+    id: voraussetzung
+    attributes:
+      label: Voraussetzung
+      description: Was vorher erledigt sein muss. Leer lassen, wenn nichts.
+    validations:
+      required: false
