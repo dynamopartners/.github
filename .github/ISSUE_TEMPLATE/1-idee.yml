@@ -1,5 +1,5 @@
 name: Idee oder Problem
-description: Kurz in deinen Worten. Claude macht daraus eine vollständige Aufgabe und fragt bei Lücken nach.
+description: Kurz in deinen Worten. Daraus wird nach Recherche und Rückfragen eine vollständige Aufgabe.
 labels: ["idee"]
 body:
   - type: textarea

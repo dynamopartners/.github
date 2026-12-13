@@ -16,6 +16,13 @@ body:
     validations:
       required: true
   - type: textarea
+    id: recherche
+    attributes:
+      label: Recherche
+      description: Was die Doku von Anthropic, Standards und Best Practice und Experten zum Thema sagen, jeweils mit Quelle. Als Aufzählung, ohne Zwischenüberschriften. Passt eine davon nicht, „nicht relevant, weil …“ mit Begründung.
+    validations:
+      required: true
+  - type: textarea
     id: umfang
     attributes:
       label: Umfang
@@ -43,6 +50,13 @@ body:
       description: Mit welchem Test, Befehl oder Blick man nachweist, dass es erfüllt ist.
     validations:
       required: true
+  - type: textarea
+    id: annahmen
+    attributes:
+      label: Annahmen
+      description: Was angenommen und im Interview nicht geklärt wurde. Leer lassen, wenn nichts.
+    validations:
+      required: false
   - type: textarea
     id: voraussetzung
     attributes:
