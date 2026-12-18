@@ -19,7 +19,7 @@ body:
     id: recherche
     attributes:
       label: Recherche
-      description: Was die Doku von Anthropic, Standards und Best Practice und Experten zum Thema sagen, jeweils mit Quelle. Als Aufzählung, ohne Zwischenüberschriften. Passt eine davon nicht, „nicht relevant, weil …“ mit Begründung.
+      description: Was die Doku von Anthropic, Standards und Best Practice und Experten zum Thema sagen, jeweils mit Quelle, dazu Messungen mit Datum. Passt eine Quelle nicht, „nicht relevant, weil …“ mit Begründung.
     validations:
       required: true
   - type: textarea
@@ -34,6 +34,20 @@ body:
     attributes:
       label: Nicht im Umfang
       description: Was ausdrücklich nicht dazugehört, auch wenn es naheliegt.
+    validations:
+      required: true
+  - type: textarea
+    id: verworfene-alternativen
+    attributes:
+      label: Verworfene Alternativen
+      description: "Jede ernsthafte Alternative als Listenpunkt (Zeile mit „-“), mit Vor- und Nachteil und „verworfen, weil …“ in derselben Zeile. Bei einer kurzen Runde stattdessen als Erstes: „Entfällt, kurze Runde:“ mit Antwort auf beide Fragen, ob es mehr als eine vertretbare Lösung gibt und ob sich ein Risiko vorher klären oder messen lässt."
+    validations:
+      required: true
+  - type: textarea
+    id: risiken
+    attributes:
+      label: Risiken
+      description: "Höchstens fünf, je ein Listenpunkt (Zeile mit „-“), beginnend mit „gemessen:“ (Zahl mit Datum), „abgefangen:“ (was es verhindert) oder „hingenommen:“ (warum es tragbar ist). Bei einer kurzen Runde stattdessen als Erstes: „Entfällt, kurze Runde:“ mit Antwort auf beide Fragen, zu Lösung und Risiko."
     validations:
       required: true
   - type: textarea
